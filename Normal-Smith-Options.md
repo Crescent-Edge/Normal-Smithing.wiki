@@ -1,6 +1,6 @@
 # Normal Smith Options
 
-  This page documents each configurable option in the Normal Smith application. 
+  This page documents each configurable option in the Normal Smith application.
 
   Each setting directly influences how the baking process computes and outputs bent normal and occlusion maps, ultimately affecting the quality, accuracy, and visual style of your final textures.
 
@@ -131,7 +131,7 @@
 ### Ray Origin Bias
   A small offset added to the starting point of each ray to prevent self-intersections.
 
-  Minimizes artifacts and erroneous intersections, ensuring cleaner map outputs.
+  Minimises artefacts and erroneous intersections, ensuring cleaner map outputs.
 
 ---
 
@@ -142,14 +142,14 @@
 
   Provides quicker visual feedback during baking, though it may slightly impact performance on lower-end systems.
 
-### Dark Mode Toggle & Set Highlight Color
+### Dark Mode Toggle & Set Highlight Colour
 - **Dark Mode Toggle:**  
     Switches the application’s UI between light and dark themes.
 
     Adjusts the visual appearance for better usability in different lighting conditions.
-- **Set Highlight Color:**  
-    Opens a color picker to set the accent color used for buttons and headers.
+- **Set Highlight Colour:**  
+    Opens a colour picker to set the accent colour used for buttons and headers.
 
-    Customizes the UI appearance to suit user preferences or branding requirements.
+    Customises the UI appearance to suit user preferences or branding requirements.
 
 ---
