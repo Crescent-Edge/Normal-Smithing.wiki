@@ -1,7 +1,7 @@
 # Final Fantasy VII Remake
 
 Comparison of the base game NB and O textures (first image in the video) vs the Normal Smith generated NB and O Textures (second image in the video).
-You should be able to see the increased more natural lighting detail as opposed to the flat light base game textures.
+You should be able to see the increased and more natural lighting detail as opposed to the flat lighting of the base game textures.
 
 https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
 
