@@ -1,8 +1,12 @@
 # Final Fantasy VII Remake
 
-  This page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
+Comparison of the base game NB and O textures (first image in the video) vs the Normal Smith generated NB and O Textures (second image in the video).
+You should be able to see the increased more natural lighting detail as opposed to the flat light base game textures.
+
+https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
 
 ---
+  This page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
 
 ## Input Files
 ### Export the FBX Model from Blender
@@ -113,6 +117,7 @@ These can be set to whatever you like.
 
 ### Ray Sample Count
   I start at 64; you can go higher for a higher quality output but that might be unnecessary for this use.  
+  In the comparison video i used 1024.
 
 ### Max Ray Distance
   Leave this at 1000.
