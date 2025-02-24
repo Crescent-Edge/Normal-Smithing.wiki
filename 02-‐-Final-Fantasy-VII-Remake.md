@@ -1,16 +1,22 @@
 # Final Fantasy VII Remake
 
-Comparison of the base game NB and O textures (first image in the video) vs the Normal Smith generated NB and O textures (second image in the video).
-You should be able to see the increased and more natural lighting detail as opposed to the flat lighting of the base game textures. Grab and drag the timeline to switch between them rapidly.
+## Youtube Video Comparison
+[![Watch the video](https://github.com/user-attachments/assets/618156ae-e90a-4d91-b152-fe796837b174)](https://youtu.be/FzzuVyddTdE)
 
-https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
+### Comparison Description
+In this video, we compare methods of baking lighting texture maps for Tifa's Hair mesh in FFVII Remake. 
+
+I compare three approaches: the base game’s hair mesh textures, a more detailed method using Normal Smith, and the “fake” bent normal technique using Blender (by Wolfenstein on the OpenFFVIIR Discord).
+
+Normal Smith uses ray-casting to generate bent normals by capturing how light interacts with the hair by averaging unobstructed light directions, leading to realistic self-occlusion and dynamic shading that shows fine details and natural shadows which can be seen in the video. Normal Smith can actaully look better than the base game in some scenes due to better self-occlusion and dynamic shading by using higher quality ray sampling and anti-aliasing.
+
+In contrast, using the Blender (Fake Bent Normal) approach simply assigns a uniform light direction per face, resulting in flatter shading without the nuanced shadowing that comes from nearby occluding geometry. This can be seen in several scenes where the hair in the Blender approach shows a flat black vs the better shading of the base game and Normal Smith.
 
 ---
-  This page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
+  The rest of this page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
 
 ## Input Files
-### Export the FBX Model from Blender
-### Blender Settings
+### How to Export the FBX Model from Blender
 #### Import Settings
   In Blender 3.6, import the model using the [Blender Uasset Addon](https://github.com/matyalatte/Blender-Uasset-Addon) and ensure "Keep Sections" is ticked and "Scale" is set to **Centimetres**.
 
@@ -25,7 +31,7 @@ https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
 
   - Under "Geometry", ensure that "Tangent Space" is ticked.
 
-        Ticking Tangent Space in Blender’s FBX export ensures that your mesh includes the necessary tangent and bitangent data. This data is essential for the app to correctly transform normals into tangent space, allowing accurate blending and shading in the baked bent normal maps. Without it, the resulting maps may have incorrect normal orientations and shading artefacts.
+    - Ticking Tangent Space in Blender’s FBX export ensures that your mesh includes the necessary tangent and bitangent data. This data is essential for the app to correctly transform normals into tangent space, allowing accurate blending and shading in the baked bent normal maps. Without it, the resulting maps may have incorrect normal orientations and shading artefacts.
 
   - Under "Armature", uncheck "Add Leaf Bones".
 
@@ -97,10 +103,6 @@ Or if you imported the textures into Blender:
 - **Off:**  
   From my testing, this is the closest to the default look in the game.  
 
-### Enhanced Tangent Processing
-- **On:**  
-  Blends the computed bent normal with the original surface normal using the mesh’s tangent basis.  
-  - Provides smoother shading by easing transitions based on the proportion of unoccluded samples.
 ---
 
 ---
@@ -120,12 +122,12 @@ These can be set to whatever you like.
   In the comparison video i used 1024.
 
 ### Max Ray Distance
-  Leave this at 1000.
+  I've left this at 1000, given the size of the mesh it probably doesn't need to be that big.
 
 ### Occlusion Threshold
-  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726.
+  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726. To match the base game, ensure that "Lerp Occlusion Towards Threshold" is off. If you want higher contract between light and dark areas in the hair, you can try having "Lerp Occlusion Towards Threshold" on.
 
 ### Ray Origin Bias
-  Set this to 0.01.
+  Set this to 0 so that the app automatically calculate this from the geometry.
 
 ---
