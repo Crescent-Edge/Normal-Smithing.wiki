@@ -8,7 +8,7 @@ In this video, we compare methods of baking lighting texture maps for Tifa's Hai
 
 I compare three approaches: the base game’s hair mesh textures, a more detailed method using Normal Smith, and the “fake” bent normal technique using Blender (by Wolfenstein on the OpenFFVIIR Discord).
 
-Normal Smith uses ray-casting to generate bent normals by capturing how light interacts with the hair by averaging unobstructed light directions, leading to realistic self-occlusion and dynamic shading that shows fine details and natural shadows which can be seen in the video. Normal Smith can actaully look better than the base game in some scenes due to better self-occlusion and dynamic shading by using higher quality ray sampling and anti-aliasing.
+Normal Smith uses ray-casting to generate bent normals by capturing how light interacts with the hair by averaging unobstructed light directions, leading to realistic self-occlusion and dynamic shading that shows fine details and natural shadows which can be seen in the video. Normal Smith can actually look better than the base game in some scenes due to better self-occlusion and dynamic shading by using higher quality ray sampling and anti-aliasing.
 
 In contrast, using the Blender (Fake Bent Normal) approach simply assigns a uniform light direction per face, resulting in flatter shading without the nuanced shadowing that comes from nearby occluding geometry. This can be seen in several scenes where the hair in the Blender approach shows a flat black vs the better shading of the base game and Normal Smith.
 
