@@ -1,4 +1,4 @@
-# Normal Smithy Options
+# Normal Smith Options
 
   This page documents each configurable option in the Normal Smithy application.
 
