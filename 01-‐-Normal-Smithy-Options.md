@@ -1,6 +1,6 @@
-# Normal Smith Options
+# Normal Smithy Options
 
-  This page documents each configurable option in the Normal Smith application.
+  This page documents each configurable option in the Normal Smithy application.
 
   Each setting directly influences how the baking process computes and outputs bent normal and occlusion maps, ultimately affecting the quality, accuracy, and visual style of your final textures.
 
