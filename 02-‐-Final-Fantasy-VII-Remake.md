@@ -1,6 +1,6 @@
 # Final Fantasy VII Remake
 
-Comparison of the base game NB and O textures (first image in the video) vs the Normal Smith generated NB and O textures (second image in the video).
+Comparison of the base game NB and O textures (first image in the video) vs the Normal Smithy generated NB and O textures (second image in the video).
 You should be able to see the increased and more natural lighting detail as opposed to the flat lighting of the base game textures. Grab and drag the timeline to switch between them rapidly.
 
 https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/5f87da66-ff51-447b-b78c-f642946cc225
 #### Import Settings
   In Blender 3.6, import the model using the [Blender Uasset Addon](https://github.com/matyalatte/Blender-Uasset-Addon) and ensure "Keep Sections" is ticked and "Scale" is set to **Centimetres**.
 
-  It is important to use "Keep Sections" as this will allow us to choose a mesh within Normal Smith's settings.
+  It is important to use "Keep Sections" as this will allow us to choose a mesh within Normal Smithy's settings.
 
   If you've extracted all of the Uassets, including textures, you can check "Load Textures".  
 
