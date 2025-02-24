@@ -1,1 +1,1 @@
-Welcome to the NormalSmith wiki!
+Welcome to the Normal Smithy wiki!
