@@ -90,14 +90,6 @@
   Clamps any occlusion values below the threshold directly to that minimum value.  
   - Results in dark areas being brightened to a fixed predefined level.
 
-### Enhanced Tangent Processing
-- **On:**  
-  Blends the computed bent normal with the original surface normal using the mesh’s tangent basis.  
-  - Provides smoother shading by easing transitions based on the proportion of unoccluded samples.
-- **Off:**  
-  Uses a basic fallback method for sample direction generation without blending.  
-  - Produces a more direct, potentially harsher bent normal output.
-  - May lead to less smooth, more abrupt shading transitions.
 ---
 
 ---
@@ -132,6 +124,8 @@
   A small offset added to the starting point of each ray to prevent self-intersections.
 
   Minimises artefacts and erroneous intersections, ensuring cleaner map outputs.
+
+  If this is set to 0, the app automatically calculates this based on the imported mesh data.
 
 ---
 
