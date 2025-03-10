@@ -66,7 +66,10 @@ Or if you imported the textures into Blender:
 ## Output Settings
 
 ### Texture Width / Texture Height
-  The standard for the game is 1024x1024.
+  The standard for the game is 1024x1024. For meshes with small UV islands (or if you are encountering black triangles on the mesh in game) try a higher resolution, as there will be more Bent Normal/Occlusion pixels per UV island.
+
+### Supersample Factor
+  I recommend 4x for a texture resolution of 1024x1024, or 1x at 4096x4096. This is to drastically reduce the image noise seen at lower resolution. Increasing this will always produce a higher quality results at the expense and time and processing power.
 
 ---
 
@@ -97,6 +100,10 @@ Or if you imported the textures into Blender:
   Generates sample directions using a cosine-weighted distribution.  
   - This is what the game is expecting for the Bent Normal Map.
 
+### Process Back-Facing Triangles
+- **On:**  
+  Usually unnecessary for the current game assets, may be necessary for custom meshes. You can check in blender if your mesh as back-facing triangles (flipped normals) by using the Face Orientation option under the show overlays button at the top right corner of the viewport.  
+
 ### Lerp Occlusion Towards Threshold
 - **On:**  
   For hair in particular, if you want higher contrast in the occluded areas but still smooth the transitions between light and dark, leave this on.
@@ -119,13 +126,13 @@ These can be set to whatever you like.
 
 ### Ray Sample Count
   I start at 64; you can go higher for a higher quality output but that might be unnecessary for this use.  
-  In the comparison video i used 1024.
+  In the comparison video I used 1024. If i am doing a texture resolution of 4096, I usually lower to around 32 due to the long processing time. However, as a general rule the higher the Ray Sample Count the better the output.
 
 ### Max Ray Distance
   I've left this at 1000, given the size of the mesh it probably doesn't need to be that big.
 
 ### Occlusion Threshold
-  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726. To match the base game, ensure that "Lerp Occlusion Towards Threshold" is off. If you want higher contract between light and dark areas in the hair, you can try having "Lerp Occlusion Towards Threshold" on.
+  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726. To match the base game, ensure that "Lerp Occlusion Towards Threshold" is off. If you want higher contract between light and dark areas in the hair, you can try having "Lerp Occlusion Towards Threshold" on. Raising this will also reduce the in game contrast further (for example between hair cards that overlap).
 
 ### Ray Origin Bias
   Set this to 0 so that the app automatically calculate this from the geometry.
