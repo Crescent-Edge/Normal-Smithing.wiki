@@ -15,7 +15,7 @@
   > When creating your FBX file from Blender, you must make sure that **Tangent Space** is ticked under **Geometry** in the right-hand side bar of the export.
 
 ### Mesh Selection
-  Displays a dropdown list of all meshes available in the loaded model. The user selects the mesh that will be used for map baking.
+  Displays a dropdown list of all meshes available in the loaded model. The user selects the mesh that will be used for map baking. The baking process will only consider the chosen mesh, the other meshes will have no influence in the occlusion baking process.
 
 ### Load Alpha Texture
   Opens a file dialog to select an alpha texture image (e.g., PNG, JPG, BMP). The alpha texture, if provided, is used during occlusion testing to simulate transparency.
@@ -30,6 +30,11 @@
   Text boxes where you define the resolution of the output textures.
 
   Higher resolutions yield more detailed maps but require more processing time. The chosen dimensions directly affect the map’s quality and file size.
+
+### Supersample Factor
+  This will scale the chosen resolution by the specified factor during the baking process and downsample back to the chosen output resolution on completion.
+
+  Higher supersample factors will yield more detailed and less noisy maps but require more processing time.
 
 ---
 
@@ -82,6 +87,13 @@
   - Distributes rays evenly without bias.
   - May be less natural for diffuse shading.
 
+### Process Back-Facing Triangles
+- **On:**  
+  Inlcudes Back-Facing triangles (ones with flipped normals) in the baking process.  
+- **Off:**  
+  Excluse Back-Facing triangles (ones with flipped normals) in the baking process.  
+  - If using blender you can tell if you have back-facing triangles by enabling the Face Orientation in the Show Overlays button usually at the top right of the viewport window.
+
 ### Lerp Occlusion Towards Threshold
 - **On:**  
   If the occlusion ratio is below the threshold, it gradually “pushes” the value toward the threshold using quadratic interpolation.  
@@ -131,6 +143,16 @@
 
 ## Additional Options
 
+### Check for Update
+  - Queries the Github latest release and checked the release version against the current installed app version.
+  - If there is a newer version available, you will asked if you want to update to the latest version.
+  - Included in Normal Smith is a seperate updater executable, which will download the latest release to the Temp folder, and overwrite the Normal Smith files with the newer version.
+  - The newer version will then be launched after the update has completed.
+
+### Check for Updates on Start
+  - Automatically check for new releases on the Github page when the app launches.
+  - You are then asked if you want to update as above.
+
 ### Fast Preview Mode (50ms)
   When enabled, the preview image updates every 50ms instead of 500ms.
 
@@ -146,4 +168,12 @@
 
     Customises the UI appearance to suit user preferences or branding requirements.
 
+### Documentation
+- **README**  
+    Opens the link to the Github README page.
+- **Wiki**  
+    Opens the link to the Github Wiki page.
+
+### Credits
+- Open a credits window with acknowledgements.
 ---
