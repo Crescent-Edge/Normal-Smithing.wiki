@@ -22,6 +22,9 @@
 
   The alpha channel influences which areas are considered occluded. Transparent or semi-transparent areas may be treated differently, affecting the occlusion map’s final appearance.
 
+  > **Important Note:**  
+  > For PNG images, the original pixel format is preserved (using a WPF decoder), meaning that grayscale images remain in an 8-bit format and color images maintain their original channel order. This might result in unexpected behavior if the texture is not prepared correctly or if a non-PNG image is used, as the fallback behavior might differ.
+
 ---
 
 ## Output Settings
@@ -144,7 +147,8 @@
 
   Minimises artefacts and erroneous intersections, ensuring cleaner map outputs.
 
-  If this is set to 0, the app automatically calculates this based on the imported mesh data.
+  > **Important Note:**  
+  > If you leave the ray origin bias at or below zero, the application will automatically calculate a recommended value based on the scene’s scale (for example, 0.1% of the model's bounding box diagonal). This dynamic computation ensures a good balance between accuracy and artifact prevention, but users should be aware that manually tweaking this value may be necessary if your model has an unusual scale.
 
 ### AA Sub-samples
   Sets the number of sub–samples per pixel used for anti–aliasing in the baking process. Higher values yield smoother edges and a cleaner final image but may increase processing time. Choose a value that best balances quality and performance for your scene.
