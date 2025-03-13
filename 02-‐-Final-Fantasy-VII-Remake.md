@@ -66,6 +66,7 @@ Or if you imported the textures into Blender:
  > - RGBA Format: The texture should include an explicit alpha channel where transparency is determined by the alpha values.
  > - RGB Format (using Greyscale): If the texture lacks a dedicated alpha channel, use a greyscale image where the luminance (from Black to White) represents transparency—darker areas will be treated as more transparent, while lighter areas will be considered opaque.
  > This distinction is crucial because the alpha texture is sampled during the baking process to determine occlusion. An improperly formatted texture may lead to inaccurate occlusion results. The application uses different methods to read the pixel data depending on the file type (for example, PNG images retain their original format using a WPF decoder), so ensuring your texture meets one of these standards will help avoid unexpected behavior during the bake.
+
  > FFVII Remake uses the RGB Greyscale format for its Alpha textures.
 ---
 
@@ -74,8 +75,11 @@ Or if you imported the textures into Blender:
 ### Texture Width / Texture Height
   The standard for the game is 1024x1024. For meshes with small UV islands (or if you are encountering black triangles on the mesh in game) try a higher resolution, as there will be more Bent Normal/Occlusion pixels per UV island.
 
+### UV Padding
+  I recommend a UV Padding of 5px at a Baking Resolution of 4096x4096 (which could also be 1024x 1024 with a 4x Super Sample). It depends on the UV maps and how much space you have between the Islands, customise to take up as much space as you need.
+
 ### Supersample Factor
-  I recommend 4x for a texture resolution of 1024x1024, or 1x at 4096x4096. This is to drastically reduce the image noise seen at lower resolution. Increasing this will always produce a higher quality results at the expense and time and processing power.
+  I recommend 4x for a texture resolution of 1024x1024, or 2x at 4096x4096. This is to drastically reduce the image noise seen at lower resolution. Increasing this will always produce a higher quality results at the expense and time and processing power.
 
 ---
 
@@ -137,10 +141,13 @@ These can be set to whatever you like.
 ### Max Ray Distance
   I've left this at 1000, given the size of the mesh it probably doesn't need to be that big.
 
-### Occlusion Threshold
-  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726. To match the base game, ensure that "Lerp Occlusion Towards Threshold" is off. If you want higher contract between light and dark areas in the hair, you can try having "Lerp Occlusion Towards Threshold" on. Raising this will also reduce the in game contrast further (for example between hair cards that overlap).
-
 ### Ray Origin Bias
   Set this to 0 so that the app automatically calculate this from the geometry.
+
+### AA Sub-Samples
+  Setting this to 4 means that for each pixel, 4 sub–samples are computed and then averaged, leading to a smoother transition across edges. Increasing the AA sub-sample count can significantly improve image quality by reducing noise and aliasing, though it will also increase processing time.
+
+### Occlusion Threshold
+  By default, the Occlusion Maps from the game appear to have a hard limit at 0.726. To match the base game, ensure that "Lerp Occlusion Towards Threshold" is off. If you want higher contract between light and dark areas in the hair, you can try having "Lerp Occlusion Towards Threshold" on. Raising this will also reduce the in game contrast further (for example between hair cards that overlap).
 
 ---
