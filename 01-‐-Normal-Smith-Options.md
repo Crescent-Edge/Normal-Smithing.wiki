@@ -34,6 +34,10 @@
 ### UV Padding (px)
   Specifies the number of extra pixels to extend UV islands during the baking process. Increasing this value helps prevent edge artifacts and texture bleeding by providing a buffer around the UV islands. Adjust this setting if you notice seams or artifacts when maps are applied to your model.
 
+  > **Important Note:**  
+  > The UV padding is applied at the supersampled resolution before the image is downscaled to the final output size. For example, if you set the output resolution to 1024×1024 with a 4× supersample factor, the baking process works at 4096×4096. If you specify a UV padding of 2 pixels, 2 pixels will be added around each UV island in the 4096×4096 image. When the image is later downscaled back to 1024×1024, the padding effect is proportionally maintained, ensuring that edge artifacts are minimized in the final texture.
+
+
 ### Supersample Factor
   This will scale the chosen resolution by the specified factor during the baking process and downsample back to the chosen output resolution on completion.
 
@@ -144,6 +148,9 @@
 
 ### AA Sub-samples
   Sets the number of sub–samples per pixel used for anti–aliasing in the baking process. Higher values yield smoother edges and a cleaner final image but may increase processing time. Choose a value that best balances quality and performance for your scene.
+
+  > **Important Note:**  
+  > The anti–aliasing (AA) sub-sample setting determines how many sub-samples per pixel are taken during the baking process. Like UV padding, these sub-samples are computed at the supersampled resolution. So, if you increase the number of AA sub-samples, you are effectively improving edge smoothing and overall quality at the high-resolution stage, with the final result being a composite of these multiple samples once downscaled to the user-specified output size.
 
 ---
 
