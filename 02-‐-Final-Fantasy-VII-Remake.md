@@ -61,6 +61,11 @@ Or if you imported the textures into Blender:
   
   The alpha texture, if provided, is used during occlusion testing to simulate transparency.
 
+ > Important Note:
+ > When preparing your alpha texture for occlusion testing, ensure that it is formatted correctly. The application supports two approaches:
+ > - RGBA Format: The texture should include an explicit alpha channel where transparency is determined by the alpha values.
+ > - RGB Format (using Greyscale): If the texture lacks a dedicated alpha channel, use a greyscale image where the luminance (from Black to White) represents transparency—darker areas will be treated as more transparent, while lighter areas will be considered opaque.
+ > This distinction is crucial because the alpha texture is sampled during the baking process to determine occlusion. An improperly formatted texture may lead to inaccurate occlusion results. The application uses different methods to read the pixel data depending on the file type (for example, PNG images retain their original format using a WPF decoder), so ensuring your texture meets one of these standards will help avoid unexpected behavior during the bake.
 ---
 
 ## Output Settings
