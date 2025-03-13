@@ -31,6 +31,9 @@
 
   Higher resolutions yield more detailed maps but require more processing time. The chosen dimensions directly affect the map’s quality and file size.
 
+### UV Padding (px)
+  Specifies the number of extra pixels to extend UV islands during the baking process. Increasing this value helps prevent edge artifacts and texture bleeding by providing a buffer around the UV islands. Adjust this setting if you notice seams or artifacts when maps are applied to your model.
+
 ### Supersample Factor
   This will scale the chosen resolution by the specified factor during the baking process and downsample back to the chosen output resolution on completion.
 
@@ -138,6 +141,9 @@
   Minimises artefacts and erroneous intersections, ensuring cleaner map outputs.
 
   If this is set to 0, the app automatically calculates this based on the imported mesh data.
+
+### AA Sub-samples
+  Sets the number of sub–samples per pixel used for anti–aliasing in the baking process. Higher values yield smoother edges and a cleaner final image but may increase processing time. Choose a value that best balances quality and performance for your scene.
 
 ---
 
