@@ -107,9 +107,9 @@
   Excluse Back-Facing triangles (ones with flipped normals) in the baking process.  
   - If using blender you can tell if you have back-facing triangles by enabling the Face Orientation in the Show Overlays button usually at the top right of the viewport window.
 
-### Lerp Occlusion Towards Threshold
+### Lerp Occlusion From Threshold
 - **On:**  
-  If the occlusion ratio is below the threshold, it gradually “pushes” the value toward the threshold using quadratic interpolation.  
+  Rescales the occlusion map from 0-1 to Occlusion Threshold-1.  
   - Lightens darker areas without fully removing the variation.
 - **Off:**  
   Clamps any occlusion values below the threshold directly to that minimum value.  
