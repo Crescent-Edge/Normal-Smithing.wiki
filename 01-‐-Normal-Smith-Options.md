@@ -12,7 +12,7 @@
   Opens a file dialog to select a 3D model (`.fbx`). The selected model is loaded using the Assimp library with post-processing steps including triangulation, UV generation, and tangent space calculation.
 
   > **Important Note:**  
-  > When creating your FBX file from Blender, you must make sure that **Tangent Space** is ticked under **Geometry** in the right-hand side bar of the export.
+  > When creating your FBX file from Blender, you must make sure that **Tangent Space** is not ticked under **Geometry** in the right-hand side bar of the export.
 
 ### Mesh Selection
   Displays a dropdown list of all meshes available in the loaded model. The user selects the mesh that will be used for map baking. The baking process will only consider the chosen mesh, the other meshes will have no influence in the occlusion baking process.
