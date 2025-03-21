@@ -14,8 +14,48 @@ Normal Smith uses ray-casting to generate bent normals by capturing how light in
 In contrast, using the Blender (Fake Bent Normal) approach simply assigns a uniform light direction per face, resulting in flatter shading without the nuanced shadowing that comes from nearby occluding geometry. This can be seen in several scenes where the hair in the Blender approach shows a flat black vs the better shading of the base game and Normal Smith.
 
 ---
-  The rest of this page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
+The rest of this page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
 
+## Settings Overview
+The settings below are for a final detailed render that takes roughly 10 minutes on a Ryzen 7950x3D.
+<div style="display: flex;">
+  <img src="https://github.com/user-attachments/assets/2bee60ce-cb6a-4e3f-b3ec-4afb6abee830" alt="Left-Hand-Side" width="500" height="500">
+  <img src="https://github.com/user-attachments/assets/5be32d35-8477-42f2-937b-91da4911ac45" alt="Right-Hand-Side" width="500" height="500">
+</div>
+### Output Settings
+- Texture Width: 2048
+- Texture Height: 2048
+- UV Padding: 0
+- Supersample Factor: 2x
+
+### UV Mapping Options
+- Bent Normal/Occlusion Map: UV 1
+- Alpha Map UV: UV 0
+
+### Map Generation Options
+#### Map Types
+- Generate Bent Normal Map: Yes
+- Generate Occlusion Map: Yes
+
+#### Sampling Options
+- Use Tangent Space: Yes
+- Use Cosine Distribution: Yes
+- Process Back-facing Triangles: No
+- Lerp Occlusion From Threshold: Yes
+
+### Swizzle Options
+- Invert X: No
+- Invert Y: Yes
+- Invert Z: No
+
+### Baking Options
+- Ray Sample Count: 64
+- Max Ray Distance: 1000
+- Ray Origin Bias: 0
+- AA Sub-Samples: 2x
+- Occlusion Threshold: 0.428
+
+## Detailed Instructions
 ## Input Files
 ### How to Export the FBX Model from Blender
 #### Import Settings
