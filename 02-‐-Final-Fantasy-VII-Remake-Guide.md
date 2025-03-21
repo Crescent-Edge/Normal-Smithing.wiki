@@ -1,10 +1,11 @@
 # Final Fantasy VII Remake
 
-## Youtube Video Comparison
-[![Watch the video](https://github.com/user-attachments/assets/618156ae-e90a-4d91-b152-fe796837b174)](https://youtu.be/FzzuVyddTdE)
+## Method Comparison Image
+![NormalSmithComparison](https://github.com/user-attachments/assets/8ffb6ee9-1e9f-4b4a-b40d-8571e9476a7e)
+
 
 ### Comparison Description
-In this video, we compare methods of baking lighting texture maps for Tifa's Hair mesh in FFVII Remake. 
+This image compares methods of baking lighting texture maps for Tifa's Hair mesh in FFVII Remake. 
 
 I compare two approaches: a more detailed method using Normal Smith and the “fake” bent normal technique using Blender (by Wolfenstein on the OpenFFVIIR Discord).
 
