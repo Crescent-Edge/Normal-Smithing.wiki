@@ -22,6 +22,7 @@ The settings below are for a final detailed render that takes roughly 10 minutes
   <img src="https://github.com/user-attachments/assets/2bee60ce-cb6a-4e3f-b3ec-4afb6abee830" alt="Left-Hand-Side" width="500" height="500">
   <img src="https://github.com/user-attachments/assets/5be32d35-8477-42f2-937b-91da4911ac45" alt="Right-Hand-Side" width="500" height="500">
 </div>
+
 ### Output Settings
 - Texture Width: 2048
 - Texture Height: 2048
@@ -54,6 +55,10 @@ The settings below are for a final detailed render that takes roughly 10 minutes
 - Ray Origin Bias: 0
 - AA Sub-Samples: 2x
 - Occlusion Threshold: 0.428
+
+ > Important Note:
+ > To get both sides of the hair mesh to appear in blender, you need to duplicate the hair mesh and the go edit->Normals->Flip.
+ > I don't join these meshes together again afterwards as this would double the amount of UVs needing to be calculated. You can leave them as seperate meshes and import into FFVIIR and everything works fine as you can see in my Tifa Shorter Hair mod.
 
 ## Detailed Instructions
 ## Input Files
