@@ -19,9 +19,10 @@ The rest of this page documents the settings I've used to generate Bent Normal a
 ## Settings Overview
 The settings below are for a final detailed render that takes roughly 10 minutes on a Ryzen 7950x3D.
 <div style="display: flex;">
-  <img src="https://github.com/user-attachments/assets/2bee60ce-cb6a-4e3f-b3ec-4afb6abee830" alt="Left-Hand-Side" width="500" height="500">
+  <img src="https://github.com/user-attachments/assets/bb68aa95-262b-4329-8e0b-a2424da2b204" alt="Left-Hand-Side" width="578" height="500">
   <img src="https://github.com/user-attachments/assets/5be32d35-8477-42f2-937b-91da4911ac45" alt="Right-Hand-Side" width="500" height="500">
 </div>
+![Screenshot 2025-03-21 174630](https://github.com/user-attachments/assets/bb68aa95-262b-4329-8e0b-a2424da2b204)
 
 ### Output Settings
 - Texture Width: 2048
