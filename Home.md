@@ -1,1 +1,1 @@
-Welcome to the Normal Smith wiki!
+Welcome to the Normal Smithing wiki!
