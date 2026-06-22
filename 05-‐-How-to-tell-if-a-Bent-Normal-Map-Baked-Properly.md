@@ -1,6 +1,6 @@
 # Material Setup
 In blender you can project the colors of the baked bent normal map back onto the mesh using the material layout below.
-> Important Note: Make sure you turn on backface culling in the hair material before attempting this. See the [Troubleshooting](https://github.com/Normal-Smith/NormalSmith/wiki/03-%E2%80%90-Troubleshooting) page for more details.
+> Important Note: Make sure you turn on backface culling in the hair material before attempting this. See the [Troubleshooting](https://github.com/Crescent-Edge/NormalSmithing/wiki/03-%E2%80%90-Troubleshooting) page for more details.
 
 ![Screenshot 2025-03-26 143459](https://github.com/user-attachments/assets/ec230b0a-4c17-4249-adcd-f659b4c3e64d)
 
