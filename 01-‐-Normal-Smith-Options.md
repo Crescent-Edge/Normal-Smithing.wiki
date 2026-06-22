@@ -1,6 +1,6 @@
-# Normal Smith Options
+# Normal Smithing Options
 
-  This page documents each configurable option in the Normal Smith application.
+  This page documents each configurable option in the Normal Smithing application.
 
   Each setting directly influences how the baking process computes and outputs bent normal and occlusion maps, ultimately affecting the quality, accuracy, and visual style of your final textures.
 
@@ -166,7 +166,7 @@
 ### Check for Update
   - Queries the Github latest release and checked the release version against the current installed app version.
   - If there is a newer version available, you will asked if you want to update to the latest version.
-  - Included in Normal Smith is a seperate updater executable, which will download the latest release to the Temp folder, and overwrite the Normal Smith files with the newer version.
+  - Included in Normal Smithing is a seperate updater executable, which will download the latest release to the Temp folder, and overwrite the Normal Smithing files with the newer version.
   - The newer version will then be launched after the update has completed.
 
 ### Check for Updates on Start
