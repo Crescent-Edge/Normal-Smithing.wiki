@@ -1,17 +1,17 @@
 # Final Fantasy VII Remake
 
 ## Method Comparison Image
-![NormalSmithComparison](https://github.com/user-attachments/assets/8ffb6ee9-1e9f-4b4a-b40d-8571e9476a7e)
+![NormalSmithingComparison](https://github.com/user-attachments/assets/8ffb6ee9-1e9f-4b4a-b40d-8571e9476a7e)
 
 
 ### Comparison Description
 This image compares methods of baking lighting texture maps for Tifa's Hair mesh in FFVII Remake. 
 
-I compare two approaches: a more detailed method using Normal Smith and the “fake” bent normal technique using Blender (by Wolfenstein on the OpenFFVIIR Discord).
+I compare two approaches: a more detailed method using Normal Smithing and the “fake” bent normal technique using Blender (by Wolfenstein on the OpenFFVIIR Discord).
 
-Normal Smith uses ray-casting to generate bent normals by capturing how light interacts with the hair by averaging unobstructed light directions, leading to realistic self-occlusion and dynamic shading that shows fine details and natural shadows which can be seen in the video.
+Normal Smithing uses ray-casting to generate bent normals by capturing how light interacts with the hair by averaging unobstructed light directions, leading to realistic self-occlusion and dynamic shading that shows fine details and natural shadows which can be seen in the video.
 
-In contrast, using the Blender (Fake Bent Normal) approach simply assigns a uniform light direction per face, resulting in flatter shading without the nuanced shadowing that comes from nearby occluding geometry. This can be seen in several scenes where the hair in the Blender approach shows a flat black vs the better shading of the base game and Normal Smith.
+In contrast, using the Blender (Fake Bent Normal) approach simply assigns a uniform light direction per face, resulting in flatter shading without the nuanced shadowing that comes from nearby occluding geometry. This can be seen in several scenes where the hair in the Blender approach shows a flat black vs the better shading of the base game and Normal Smithing.
 
 ---
 The rest of this page documents the settings I've used to generate Bent Normal and Occlusion maps for Final Fantasy VII Remake.
@@ -66,7 +66,7 @@ The settings below are for a final detailed render that takes roughly 10 minutes
 #### Import Settings
   In Blender 3.6, import the model using the [Blender Uasset Addon](https://github.com/matyalatte/Blender-Uasset-Addon) and ensure "Keep Sections" is ticked and "Scale" is set to **Centimetres**.
 
-  It is important to use "Keep Sections" as this will allow us to choose a mesh within Normal Smith's settings.
+  It is important to use "Keep Sections" as this will allow us to choose a mesh within Normal Smithing's settings.
 
   If you've extracted all of the Uassets, including textures, you can check "Load Textures".  
 
